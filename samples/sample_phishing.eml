@@ -1,0 +1,46 @@
+Return-Path: <alerts@paypaI-security.com>
+Received: from mail.fakehost.ru (mail.fakehost.ru [185.23.45.67])
+        by mx.example.com with ESMTP id A1B2C3
+        for <user@example.com>; Tue, 2 Jan 2026 10:15:32 +0300
+From: "PayPal Security" <alerts@paypaI-security.com>
+Reply-To: support@paypaI-security.com
+To: user@example.com
+Subject: =?UTF-8?B?QWN0aW9uIFJlcXVpcmVkOiBWZXJpZnkgWW91ciBBY2NvdW50?=
+Date: Tue, 2 Jan 2026 07:15:30 +0000
+Message-ID: <20260102071530.12345@mail.fakehost.ru>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="----=_Part_12345_67890"
+
+------=_Part_12345_67890
+Content-Type: text/plain; charset="UTF-8"
+
+Dear Customer,
+
+We detected unusual activity on your account.
+Please verify your account immediately to avoid suspension.
+
+Verify here:
+http://paypaI-security.com/login
+
+PayPal Security Team
+
+------=_Part_12345_67890
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+  <body>
+    <p>Dear Customer,</p>
+    <p>
+      We detected <b>unusual activity</b> on your account.<br>
+      Please verify your account <b>immediately</b> to avoid suspension.
+    </p>
+    <p>
+      <a href="http://paypaI-security.com/login">
+        Verify your account
+      </a>
+    </p>
+    <p>PayPal Security Team</p>
+  </body>
+</html>
+
+------=_Part_12345_67890--

@@ -1,0 +1,57 @@
+Return-Path: <notifications@github.com>
+Received: from mail.github.com (mail.github.com [140.82.113.25])
+        by mx.example.com with ESMTP id Z9Y8X7
+        for <user@example.com>; Tue, 2 Jan 2026 11:20:10 +0300
+From: "GitHub" <notifications@github.com>
+Reply-To: notifications@github.com
+To: user@example.com
+Subject: [GitHub] New login from a new device
+Date: Tue, 2 Jan 2026 08:20:05 +0000
+Message-ID: <20260102082005.abcde@mail.github.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="----=_GitHub_Notification_001"
+
+------=_GitHub_Notification_001
+Content-Type: text/plain; charset="UTF-8"
+
+Hi Mehmet,
+
+We noticed a new sign-in to your GitHub account from a new device.
+
+Location: Istanbul, Türkiye
+Browser: Chrome on Linux
+
+If this was you, no action is required.
+If not, you can review your security activity here:
+https://github.com/settings/security
+
+Thanks,
+GitHub Security Team
+
+------=_GitHub_Notification_001
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+  <body>
+    <p>Hi Mehmet,</p>
+    <p>
+      We noticed a new sign-in to your GitHub account from a new device.
+    </p>
+    <ul>
+      <li><b>Location:</b> Istanbul, Türkiye</li>
+      <li><b>Browser:</b> Chrome on Linux</li>
+    </ul>
+    <p>
+      If this was you, no action is required.<br>
+      If not, you can review your security activity here:
+    </p>
+    <p>
+      <a href="https://github.com/settings/security">
+        Review security activity
+      </a>
+    </p>
+    <p>Thanks,<br>GitHub Security Team</p>
+  </body>
+</html>
+
+------=_GitHub_Notification_001--
